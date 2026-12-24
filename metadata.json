@@ -1,0 +1,6 @@
+{
+  "name": "Adham Finance",
+  "description": "Mobile-first personal finance tracker for fast EGP expense logging, custom categories, savings goals, and local-only JSON backup and restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
